@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Privacy Policy | Daily Mood</title>
-<meta name="description" content="Privacy Policy of the Android app Daily Mood: Habit Tracker, published by Scriptintech.">
+<meta name="description" content="Privacy Policy of the Android app Daily Mood: Habit Tracker.">
 <style>
 :root { --bg:#fff; --ink:#1c1b22; --muted:#625f70; --line:#e6e3ef; --link:#5b3cb8; }
 @media (prefers-color-scheme: dark) {
@@ -29,7 +29,7 @@ footer { color:var(--muted); font-size:14px; padding-top:24px; padding-bottom:48
 <main>
 <h1>Privacy Policy</h1>
 <p>Effective date: 14 December 2026</p>
-<p>This is the privacy policy of the Android app Daily Mood: Habit Tracker (package name argha.tools.habittracker), called "Daily Mood" or "the app" below. It is published by Scriptintech ("we", "us").</p>
+<p>This is the privacy policy of the Android app Daily Mood: Habit Tracker, called "Daily Mood" or "the app" below. "We" and "us" mean the developer of Daily Mood.</p>
 <p>This policy describes version 2.0 and later. Version 1.0 had no Daily Mood Pro and no Google Play billing; everything here about what stays on your phone applies to it too.</p>
 <h2>In short</h2>
 <ul>
@@ -66,14 +66,15 @@ footer { color:var(--muted); font-size:14px; padding-top:24px; padding-bottom:48
 <p>Daily Mood Pro is an optional one-time purchase made through Google Play. When you buy it, Google Play shows its own purchase screen, and Google handles your payment and your Google account under the Google Play terms and the Google privacy policy (<a href="https://policies.google.com/privacy).">https://policies.google.com/privacy).</a> We never receive your card or bank details.</p>
 <p>To know whether you have Pro, the app asks the Play Store app on your phone which Daily Mood purchases belong to the Google account signed in there, and what Pro costs. It asks when you open the app, open the Pro page, buy, or tap Restore purchase. Google Play answers whether Pro is bought, still waiting for the payment, or not bought, and gives the app a purchase token. For a new purchase the app hands that token back to the Play Store app to confirm that it received the purchase, as Google requires. The app keeps only the answer (Pro or not) in its own storage, so that Pro also works offline. If Google Play says that the purchase is gone, for example because it was refunded, Pro ends. The app never receives your payment details, nor the name or email address of your Google account. The app itself sends nothing anywhere: the Play Store app does all the communication with Google.</p>
 <p>When you buy Pro, Google keeps a record of the order in our Google Play Console, as for every purchase on Google Play, and gives us sales reports. We use them only for accounting, refunds and support, and do not combine them with anything else.</p>
-<p>The Google Play Billing library that the app uses comes with a part that would send usage logs about the library to Google. It is switched off in Daily Mood, and the app has no internet permission.</p>
+<p>The Google Play Billing library that the app uses comes with a part that would send usage logs about the library to Google. It is switched off in Daily Mood, and the app has no internet permission. The library also brings parts of Google Play services with it (Base, Basement, Tasks, and Location with Places Placereport). Daily Mood does not use them itself, and because the app has no location permission and never asks for one, they cannot get your location through it. They are listed in the app under Settings, Help and about, Open-source licenses.</p>
 <h2>Permissions</h2>
 <ul>
 <li>Show notifications: to show the reminders you set, and to tell you about a badge earned from a notification button or a widget. On Android 13 and newer, Android asks you first; on older versions notifications are allowed unless you turn them off in your phone's settings.</li>
 <li>Use biometric hardware: only if you switch on unlocking with fingerprint or face. The app never sees your fingerprint or face, Android only tells it whether it matched.</li>
 <li>Run at start-up: to set your reminders again after the phone restarts.</li>
 <li>Google Play billing: lets the app ask the Play Store app to sell you Daily Mood Pro and to tell whether you bought it. It does not give the app access to the internet.</li>
-<li>The app has no internet permission. Libraries that ask for network access by default have that request removed.</li>
+<li>The app's own permission (its name ends in DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION): added by Android's AndroidX library so that only Daily Mood itself can send some messages to its own parts. It gives the app no access to anything, and Android may show it in the list of permissions.</li>
+<li>The app has no internet permission. Libraries that ask for network access (and for keeping the phone awake or running a foreground service) by default have that request removed.</li>
 </ul>
 <p>If you install the app from Google Play, Google Play adds a check that the app came from Google Play, and with it one more permission for that check (com.android.vending.CHECK_LICENSE). The Play Store app on your phone answers it.</p>
 <p>The app does not access your contacts, location, camera, microphone, photos, messages, calls, device identifiers or advertising ID. Of your files it only gets the ones you create or choose for an export or a backup, the folder you choose for auto backup, and the file you choose to restore.</p>
@@ -98,13 +99,11 @@ footer { color:var(--muted); font-size:14px; padding-top:24px; padding-bottom:48
 <h2>Changes to this policy</h2>
 <p>If the app changes in a way that affects your privacy, this policy will be updated before that version is released, and the date above will change. Important changes are also mentioned in the app under Settings, Help and about, What's new.</p>
 <h2>Contact</h2>
-<p>Publisher: Scriptintech<br>
-Developer: Argha Das<br>
-Questions about privacy: <a href="mailto:developer.arghadas@gmail.com">developer.arghadas@gmail.com</a></p>
+<p>Questions about privacy: <a href="mailto:developer.arghadas@gmail.com">developer.arghadas@gmail.com</a></p>
 </main>
 <footer>
 <p><a href="terms-of-use.html">Terms of Use</a></p>
-<p>&copy; 2026 Argha Das. Published by Scriptintech. Android and Google Play are trademarks of Google LLC.</p>
+<p>Android and Google Play are trademarks of Google LLC.</p>
 </footer>
 </body>
 </html>
